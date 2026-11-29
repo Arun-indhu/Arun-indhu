@@ -63,12 +63,8 @@
 - Designed and simulated a four-channel digital multiplexing system.
 - Tools: MATLAB and Simulink.
 
-### 4. ESP32 Traffic Light Controller
-- Beginner Embedded Systems project.
-- Implementing traffic light sequencing using ESP32.
-- Simulation using Wokwi.
 
-### 5. IoT-Based Smart Water Flow Control System
+### 4. IoT-Based Smart Water Flow Control System
 - Smart Water Flow Control, Usage Monitoring and Leakage Detection System for Hostels.
 - Focused on IoT-based water monitoring and leakage detection.
 - Role: Product Analysis.
@@ -116,10 +112,10 @@
 <a href="https://github.com/Arun-indhu">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
-<a href="YOUR_LINKEDIN_URL">
+<a href="https://www.linkedin.com/in/arun-mariappan-b88440327">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
 </a>
-<a href="mailto:YOUR_EMAIL">
+<a href="mailto:arunmariappan1602@gmail.com">
 <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
 </p>
