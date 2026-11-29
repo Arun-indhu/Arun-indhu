@@ -1,16 +1,137 @@
-## Hi there 👋
 
-<!--
-**Arun-indhu/Arun-indhu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<div align="center">
 
-Here are some ideas to get you started:
+# Hi 👋, I'm Arun Indhu
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### B.Tech Electronics and Communication Engineering | Embedded Engineering
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=00C9A7&center=true&vCenter=true&width=650&lines=Aspiring+Embedded+Systems+Engineer;Learning+Embedded+C+%26+ESP32;Exploring+IoT+%26+Microcontrollers;Building+Real-World+Electronics+Projects" />
+
+</div>
+
+---
+
+## 👨‍💻 About Me
+
+- 🎓 B.Tech student in Electronics and Communication Engineering.
+- 🔌 Interested in Embedded Systems and IoT Development.
+- 💻 Currently learning Embedded C Programming.
+- ⚡ Exploring ESP32, Arduino and Microcontrollers.
+- 🚀 Interested in Hardware-Software Integration.
+- 🎯 Looking for Embedded Systems / IoT Internship opportunities.
+
+---
+
+## 🛠️ Technical Skills
+
+### Programming Languages
+<p>
+<img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
+<img src="https://img.shields.io/badge/MATLAB-orange?style=for-the-badge&logo=mathworks&logoColor=white"/>
+</p>
+
+### Hardware & Platforms
+<p>
+<img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white"/>
+<img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white"/>
+</p>
+
+### Tools & Software
+<p>
+<img src="https://img.shields.io/badge/Arduino_IDE-00979D?style=for-the-badge&logo=arduino&logoColor=white"/>
+<img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white"/>
+<img src="https://img.shields.io/badge/Simulink-0076A8?style=for-the-badge&logo=mathworks&logoColor=white"/>
+<img src="https://img.shields.io/badge/Wokwi-20232A?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</p>
+
+---
+
+## 🚀 My Projects
+
+### 1. Footstep Energy Generator
+- First-year hardware project.
+- Explores energy generation from footsteps.
+- Focused on basic electronics and energy conversion.
+
+### 2. Real-Time Signal Analysis and Filtering Using MATLAB
+- Second-year software project.
+- Signal analysis and filtering using MATLAB simulation.
+
+### 3. Digital Multiplexing System Using MATLAB
+- Designed and simulated a four-channel digital multiplexing system.
+- Tools: MATLAB and Simulink.
+
+### 4. ESP32 Traffic Light Controller
+- Beginner Embedded Systems project.
+- Implementing traffic light sequencing using ESP32.
+- Simulation using Wokwi.
+
+### 5. IoT-Based Smart Water Flow Control System
+- Smart Water Flow Control, Usage Monitoring and Leakage Detection System for Hostels.
+- Focused on IoT-based water monitoring and leakage detection.
+- Role: Product Analysis.
+
+---
+
+## 📚 Currently Learning
+
+- Embedded C Programming
+- ESP32 Development
+- IoT Fundamentals
+- Microcontroller Interfacing
+- Sensor Integration
+- Real-Time Embedded Systems
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Arun-indhu&show_icons=true&theme=tokyonight&hide_border=true" height="165"/>
+
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arun-indhu&layout=compact&theme=tokyonight&hide_border=true" height="165"/>
+
+<img src="https://streak-stats.demolab.com?user=Arun-indhu&theme=tokyonight&hide_border=true" />
+
+</div>
+
+---
+
+## 🎯 Career Interests
+
+- Embedded Systems Engineering
+- IoT Development
+- Firmware Development
+- Hardware-Software Integration
+- Electronics Product Development
+
+---
+
+## 🤝 Let's Connect
+
+<p>
+<a href="https://github.com/Arun-indhu">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="YOUR_LINKEDIN_URL">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+</p>
+
+---
+
+<div align="center">
+
+### 💡 "Learning Today, Building Tomorrow!"
+
+⭐ Thanks for visiting my GitHub profile!
+
+<img src="https://komarev.com/ghpvc/?username=Arun-indhu&label=Profile%20Views&color=blue&style=flat" />
+
+</div>
