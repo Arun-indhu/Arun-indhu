@@ -69,6 +69,12 @@
 - Focused on IoT-based water monitoring and leakage detection.
 - Role: Product Analysis.
 
+- 
+### 5. ESP32 Traffic Light Controller
+- Developed using ESP32 and Embedded C.
+- Simulated using Wokwi.
+- Practiced GPIO programming and LED interfacing.
+- Tools: ESP32, Wokwi, GitHub.
 ---
 
 ## 📚 Currently Learning
