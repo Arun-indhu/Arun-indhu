@@ -1,5 +1,4 @@
-
-<div align="center">
+ <div align="center">
 
 # Hi 👋, I'm Arun Indhu
 
@@ -16,7 +15,7 @@
 - 🎓 B.Tech student in Electronics and Communication Engineering.
 - 🔌 Interested in Embedded Systems and IoT Development.
 - 💻 Currently learning Embedded C Programming.
-- ⚡ Exploring ESP32, Arduino and Microcontrollers.
+- ⚡ Exploring ESP32, Arduino, STM32 and Microcontrollers.
 - 🚀 Interested in Hardware-Software Integration.
 - 🎯 Looking for Embedded Systems / IoT Internship opportunities.
 
@@ -24,23 +23,31 @@
 
 ## 🛠️ Technical Skills
 
-### Programming Languages
+### 💻 Programming Languages
+
 <p>
 <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
-<img src="https://img.shields.io/badge/MATLAB-orange?style=for-the-badge&logo=mathworks&logoColor=white"/>
+<img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white"/>
 </p>
 
-### Hardware & Platforms
+### 🔌 Hardware & Platforms
+
 <p>
+<img src="https://img.shields.io/badge/Arduino_UNO-00979D?style=for-the-badge&logo=arduino&logoColor=white"/>
 <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white"/>
-<img src="https://img.shields.io/badge/Arduino-00979D?style=for-the-badge&logo=arduino&logoColor=white"/>
+<img src="https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white"/>
+<img src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white"/>
 </p>
 
-### Tools & Software
+### ⚙️ Tools & Software
+
 <p>
 <img src="https://img.shields.io/badge/Arduino_IDE-00979D?style=for-the-badge&logo=arduino&logoColor=white"/>
+<img src="https://img.shields.io/badge/Keil_uVision-394049?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/STM32CubeIDE-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white"/>
 <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white"/>
-<img src="https://img.shields.io/badge/Simulink-0076A8?style=for-the-badge&logo=mathworks&logoColor=white"/>
+<img src="https://img.shields.io/badge/Proteus-20232A?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/Google_Antigravity-4285F4?style=for-the-badge&logo=google&logoColor=white"/>
 <img src="https://img.shields.io/badge/Wokwi-20232A?style=for-the-badge"/>
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
@@ -50,37 +57,37 @@
 
 ## 🚀 My Projects
 
-### 1. Footstep Energy Generator
+### 1. ⚡ Footstep Energy Generator
 - First-year hardware project.
 - Explores energy generation from footsteps.
 - Focused on basic electronics and energy conversion.
 
-### 2. Real-Time Signal Analysis and Filtering Using MATLAB
+### 2. 📊 Real-Time Signal Analysis and Filtering Using MATLAB
 - Second-year software project.
 - Signal analysis and filtering using MATLAB simulation.
 
-### 3. Digital Multiplexing System Using MATLAB
+### 3. 🔄 Digital Multiplexing System Using MATLAB
 - Designed and simulated a four-channel digital multiplexing system.
 - Tools: MATLAB and Simulink.
 
-
-### 4. IoT-Based Smart Water Flow Control System
+### 4. 💧 IoT-Based Smart Water Flow Control System
 - Smart Water Flow Control, Usage Monitoring and Leakage Detection System for Hostels.
 - Focused on IoT-based water monitoring and leakage detection.
 - Role: Product Analysis.
 
-- 
-### 5. ESP32 Traffic Light Controller
+### 5. 🚦 ESP32 Traffic Light Controller
 - Developed using ESP32 and Embedded C.
 - Simulated using Wokwi.
 - Practiced GPIO programming and LED interfacing.
 - Tools: ESP32, Wokwi, GitHub.
+
 ---
 
 ## 📚 Currently Learning
 
 - Embedded C Programming
 - ESP32 Development
+- STM32 Microcontroller Programming
 - IoT Fundamentals
 - Microcontroller Interfacing
 - Sensor Integration
