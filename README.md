@@ -81,7 +81,7 @@
 - Practiced GPIO programming and LED interfacing.
 - Tools: ESP32, Wokwi, GitHub.
 
-- ### 🏠 Smart Home IoT Automation
+### 6. 🏠 Smart Home IoT Automation
 
 An IoT-based smart home monitoring and automation system using ESP32, DHT22, Firebase and Flutter.
 
