@@ -81,6 +81,21 @@
 - Practiced GPIO programming and LED interfacing.
 - Tools: ESP32, Wokwi, GitHub.
 
+- ### 🏠 Smart Home IoT Automation
+
+An IoT-based smart home monitoring and automation system using ESP32, DHT22, Firebase and Flutter.
+
+**Features:**
+- Real-time temperature and humidity monitoring.
+- Firebase cloud database integration.
+- Fan and Light ON/OFF control.
+- Flutter dashboard with analytics and activity history.
+- ESP32 simulation using Wokwi.
+
+**Technologies:** ESP32 | Embedded C | DHT22 | Flutter | Firebase | Wokwi
+
+🔗 [**View Project Repository →**](https://github.com/Arun-indhu/Smart-Home-IoT-Automation)
+
 ---
 
 ## 📚 Currently Learning
