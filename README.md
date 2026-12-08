@@ -7,11 +7,19 @@
 
 **Aspiring Embedded Systems Engineer | IoT Enthusiast**
 
-Building my knowledge in Embedded C, ESP32, microcontrollers and IoT applications.
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=00C9A7&center=true&vCenter=true&width=700&lines=Aspiring+Embedded+Systems+Engineer;Exploring+ESP32+%26+STM32;Learning+Embedded+C+Programming;Building+IoT+%26+Electronics+Projects" />
 
-[![GitHub](https://img.shields.io/badge/GitHub-Arun--indhu-181717?style=for-the-badge&logo=github)](https://github.com/Arun-indhu)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/arun-mariappan-b88440327)
-[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:arunmariappan1602@gmail.com)
+<p>
+  <a href="https://github.com/Arun-indhu">
+    <img src="https://img.shields.io/badge/GitHub-Arun--indhu-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://www.linkedin.com/in/arun-mariappan-b88440327">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin" />
+  </a>
+  <a href="mailto:arunmariappan1602@gmail.com">
+    <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail" />
+  </a>
+</p>
 
 </div>
 
@@ -20,89 +28,132 @@ Building my knowledge in Embedded C, ESP32, microcontrollers and IoT application
 ## 👨‍💻 About Me
 
 - 🎓 B.Tech Electronics and Communication Engineering student.
-- 🔧 Specialization in Embedded Engineering.
-- 📚 Currently in **5th Semester**.
-- 🎯 Expected Graduation: **2028**.
-- 📊 CGPA: **8.57/10**.
-- 💡 Interested in Embedded Systems, IoT and hardware-software integration.
-- 🚀 Working towards becoming an Embedded Systems Engineer.
+- 🔌 Specialization in Embedded Engineering.
+- 📚 Currently in 5th Semester | Expected Graduation: 2028.
+- 📊 CGPA: 8.57/10.
+- 💻 Learning Embedded C and microcontroller programming.
+- ⚡ Exploring ESP32, STM32, Arduino and IoT technologies.
+- 🔧 Interested in firmware development and hardware-software integration.
+- 🚀 Building practical electronics and embedded systems projects.
+- 🎯 Open to Embedded Systems and IoT internship opportunities.
 
 ---
 
 ## 🛠️ Technical Skills
 
-| Category | Technologies |
-|---|---|
-| Programming Languages | C, Python, MATLAB |
-| Embedded Systems | Embedded C (Learning), Arduino, ESP32 |
-| Microcontrollers | ESP32, STM32 (Learning) |
-| IoT & App Development | Firebase, Flutter, Dart |
-| Simulation Tools | Wokwi, MATLAB/Simulink |
-| Development IDEs | Visual Studio Code (VS Code), Arduino IDE |
-| Other Tools | Git, GitHub |
+### 💻 Programming Languages
+
+<p>
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/>
+  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Embedded_C-Learning-394049?style=for-the-badge"/>
+</p>
+
+### 🔌 Hardware & Microcontrollers
+
+<p>
+  <img src="https://img.shields.io/badge/Arduino_UNO-00979D?style=for-the-badge&logo=arduino&logoColor=white"/>
+  <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white"/>
+  <img src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white"/>
+</p>
+
+### ⚙️ Development Tools & Platforms
+
+<p>
+  <img src="https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Arduino_IDE-00979D?style=for-the-badge&logo=arduino&logoColor=white"/>
+  <img src="https://img.shields.io/badge/STM32CubeIDE-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Keil_uVision-394049?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Proteus-20232A?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Wokwi-20232A?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</p>
+
+### 🌐 IoT & Application Development
+
+<p>
+  <img src="https://img.shields.io/badge/ESP32_IoT-E7352C?style=for-the-badge&logo=espressif&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/>
+  <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/>
+</p>
 
 ---
 
 ## 🚀 Featured Projects
 
-### 1. Smart Home IoT Automation and Environmental Monitoring System
+### 1. 🏠 Smart Home IoT Automation and Environmental Monitoring
 
-- Developed a Flutter-based smart home monitoring interface.
-- Integrated ESP32 with DHT22 temperature and humidity sensor.
-- Used Firebase Realtime Database for sensor data and device commands.
-- Implemented fan and light control using simulated LED indicators.
-- Built and tested the system using Wokwi simulation.
+**ESP32 | DHT22 | Firebase | Flutter | Wokwi**
 
-**Technologies:** ESP32, Flutter, Firebase, DHT22, Wokwi
+- Developed an ESP32-based smart home monitoring and automation simulation.
+- Integrated DHT22 for real-time temperature and humidity monitoring.
+- Connected ESP32 with Firebase Realtime Database.
+- Developed a Flutter application for sensor monitoring and device control.
+- Implemented Fan and Light ON/OFF controls through Firebase.
+- Added analytics and activity history to the mobile application.
 
-🔗 [View Project Repository](https://github.com/Arun-indhu/Smart-Home-IoT-Automation)
+🔗 [**View Project Repository**](https://github.com/Arun-indhu/Smart-Home-IoT-Automation)
 
-### 2. ESP32 Traffic Light Controller
+### 2. 🚦 ESP32 Traffic Light Controller
 
-- Designed a traffic light control simulation using ESP32.
-- Implemented red, yellow and green LED sequences.
-- Used GPIO pins to control the LEDs.
-- Tested the circuit using Wokwi.
+**ESP32 | Embedded C | GPIO | Wokwi**
 
-**Technologies:** ESP32, Embedded C, Wokwi
+- Developed a traffic light controller using ESP32.
+- Configured Red, Yellow and Green LEDs using GPIO pins.
+- Implemented LED control logic.
+- Tested the complete circuit through Wokwi simulation.
 
-🔗 [View Project Repository](https://github.com/Arun-indhu/ESP32-Traffic-Light-Controller)
+🔗 [**View Project Repository**](https://github.com/Arun-indhu/ESP32-Traffic-Light-Controller)
 
-### 3. Digital Multiplexing System Using MATLAB/Simulink
+### 3. 🔄 Digital Multiplexing System Using MATLAB and Simulink
 
-- Developed a four-channel digital multiplexing simulation.
-- Observed input and output signals using scopes.
+**MATLAB | Simulink | Digital Communication**
 
-**Technologies:** MATLAB, Simulink
+- Designed a four-channel digital multiplexing system.
+- Simulated multiplexing and demultiplexing operations.
+- Observed input and output signals using simulation scopes.
 
-### 4. Real-Time Signal Analysis and Filtering
+### 4. 📊 Real-Time Signal Analysis and Filtering Using MATLAB
 
-- Performed signal analysis and filtering using MATLAB simulation.
+**MATLAB | Simulink | Signal Processing**
 
-**Technologies:** MATLAB, Signal Processing
+- Developed a MATLAB-based signal analysis and filtering simulation.
+- Applied signal processing techniques to study noise reduction.
+- Worked on signal characteristics and analysis.
 
-### 5. Footstep Energy Generator
+### 5. 💧 IoT-Based Smart Water Flow Control System
 
-- Participated in a team-based energy generation project.
+**IoT | Smart Monitoring | Product Analysis**
 
-**Domain:** Energy Harvesting
+- Explored smart water flow control and usage monitoring for hostels.
+- Researched sensors and technologies for water monitoring.
+- Identified product features for leakage detection and automated control.
+- Role: Product Analysis.
 
-### 6. IoT-Based Smart Water Flow Control, Usage Monitoring and Leakage Detection System for Hostels
+### 6. ⚡ Footstep Energy Generator
 
-- Contributed to product analysis for an IoT-based water management concept.
+**Piezoelectric Sensors | Electronics | Energy Harvesting**
 
-**Domain:** IoT, Smart Water Management
+- Collaborated on a first-year hardware project.
+- Explored electrical energy generation from footsteps.
+- Worked on basic energy harvesting and circuit implementation.
 
 ---
 
-## 📖 Currently Learning
+## 📚 Currently Learning
 
-- Embedded C programming
-- Microcontroller architecture
-- ESP32 and STM32 development
-- ADC, timers and interrupts
-- UART, SPI and I2C communication
-- Embedded Systems and IoT applications
+- Embedded C Programming
+- STM32 Microcontroller Programming
+- ADC and Timer Interfacing
+- UART, SPI and I2C Communication
+- Sensor Interfacing
+- Real-Time Embedded Systems
+- IoT Application Development
 
 ---
 
@@ -110,24 +161,55 @@ Building my knowledge in Embedded C, ESP32, microcontrollers and IoT application
 
 <div align="center">
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Arun-indhu&show_icons=true&theme=tokyonight&hide_border=true)
+<img src="https://github-readme-stats.vercel.app/api?username=Arun-indhu&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Arun-indhu&layout=compact&theme=tokyonight&hide_border=true)
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arun-indhu&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 
-![GitHub Streak](https://streak-stats.demolab.com?user=Arun-indhu&theme=tokyonight&hide_border=true)
+<img src="https://streak-stats.demolab.com?user=Arun-indhu&theme=tokyonight&hide_border=true" />
 
 </div>
 
 ---
 
-## 🤝 Connect With Me
+## 🎯 Career Interests
 
-- **GitHub:** https://github.com/Arun-indhu
-- **LinkedIn:** https://www.linkedin.com/in/arun-mariappan-b88440327
-- **Email:** arunmariappan1602@gmail.com
+- Embedded Systems Engineering
+- Firmware Development
+- Internet of Things (IoT)
+- Microcontroller Programming
+- Hardware-Software Integration
+- Electronics Product Development
+
+**Career Goal:** To develop strong practical skills in embedded firmware, microcontrollers and IoT systems while contributing to real-world engineering projects.
+
+---
+
+## 🤝 Let's Connect
 
 <div align="center">
 
-### "Learning, Building and Exploring Embedded Systems 🚀"
+<a href="https://github.com/Arun-indhu">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+<a href="https://www.linkedin.com/in/arun-mariappan-b88440327">
+<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/>
+</a>
+
+<a href="mailto:arunmariappan1602@gmail.com">
+<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 "Learning Today, Building Tomorrow!"
+
+⭐ Thanks for visiting my GitHub profile!
+
+<img src="https://komarev.com/ghpvc/?username=Arun-indhu&label=Profile%20Views&color=blue&style=flat" />
 
 </div>
