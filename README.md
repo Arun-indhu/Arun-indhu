@@ -119,11 +119,6 @@
 - Real-Time Embedded Systems
 - IoT Application Development
 
-### 🔬 Upcoming Learning Project
-
-**STM32 Mini Digital Oscilloscope – Simulation**
-
-Planning to explore ADC sampling, timer-based signal acquisition, waveform display and signal measurements through STM32 simulation.
 
 ---
 
