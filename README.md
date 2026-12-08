@@ -1,4 +1,4 @@
-&#x20;\<div align="center">
+<div align="center">
 
 # Hi 👋, I'm Arun Indhu M
 
@@ -6,11 +6,11 @@
 
 **Aspiring Embedded Systems Engineer | IoT Enthusiast**
 
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=00C9A7&center=true&vCenter=true&width=700&lines=Aspiring+Embedded+Systems+Engineer;Exploring+ESP32+%26+STM32;Learning+Embedded+C+Programming;Building+IoT+%26+Electronics+Projects](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=21\&pause=1000\&color=00C9A7\&center=true\&vCenter=true\&width=700\&lines=Aspiring+Embedded+Systems+Engineer;Exploring+ESP32+%26+STM32;Learning+Embedded+C+Programming;Building+IoT+%26+Electronics+Projects)" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&pause=1000&color=00C9A7&center=true&vCenter=true&width=700&lines=Aspiring+Embedded+Systems+Engineer;Exploring+ESP32+%26+STM32;Learning+Embedded+C+Programming;Building+IoT+%26+Electronics+Projects" />
 
-\<p>   \<a href="[https://github.com/Arun-indhu](https://github.com/Arun-indhu)">     \<img src="[https://img.shields.io/badge/GitHub-Arun--indhu-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Arun--indhu-181717?style=for-the-badge\&logo=github)" />   \</a>   \<a href="[https://www.linkedin.com/in/arun-mariappan-b88440327](https://www.linkedin.com/in/arun-mariappan-b88440327)">     \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin](https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge\&logo=linkedin)" />   \</a>   \<a href="mailto\:arunmariappan1602\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail](https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge\&logo=gmail)" />   \</a> \</p>
+<p>   <a href="https://github.com/Arun-indhu">     <img src="https://img.shields.io/badge/GitHub-Arun--indhu-181717?style=for-the-badge&logo=github" />   </a>   <a href="https://www.linkedin.com/in/arun-mariappan-b88440327">     <img src="https://img.shields.io/badge/LinkedIn-Connect-0077B5?style=for-the-badge&logo=linkedin" />   </a>   <a href="mailto:arunmariappan1602@gmail.com">     <img src="https://img.shields.io/badge/Email-Contact-D14836?style=for-the-badge&logo=gmail" />   </a> </p>
 
-\</div>
+</div>
 
 ---
 
@@ -32,19 +32,19 @@
 
 ### 💻 Programming Languages
 
-\<p> \<img src="[https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white](https://img.shields.io/badge/C-00599C?style=for-the-badge\&logo=c\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3776AB?style=for-the-badge\&logo=python\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge\&logo=mathworks\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Embedded_C-Learning-394049?style=for-the-badge](https://img.shields.io/badge/Embedded_C-Learning-394049?style=for-the-badge)"/> \</p>
+<p> <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white"/> <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"/> <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white"/> <img src="https://img.shields.io/badge/Embedded_C-Learning-394049?style=for-the-badge"/> </p>
 
 ### 🔌 Hardware & Microcontrollers
 
-\<p> \<img src="[https://img.shields.io/badge/Arduino_UNO-00979D?style=for-the-badge&logo=arduino&logoColor=white](https://img.shields.io/badge/Arduino_UNO-00979D?style=for-the-badge\&logo=arduino\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white](https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge\&logo=espressif\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white](https://img.shields.io/badge/STM32-03234B?style=for-the-badge\&logo=stmicroelectronics\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white](https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=for-the-badge\&logo=raspberrypi\&logoColor=white)"/> \</p>
+<p> <img src="https://img.shields.io/badge/Arduino_UNO-00979D?style=for-the-badge&logo=arduino&logoColor=white"/> <img src="https://img.shields.io/badge/ESP32-E7352C?style=for-the-badge&logo=espressif&logoColor=white"/> <img src="https://img.shields.io/badge/STM32-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white"/> <img src="https://img.shields.io/badge/Raspberry_Pi-C51A4A?style=for-the-badge&logo=raspberrypi&logoColor=white"/> </p>
 
 ### ⚙️ Development Tools & Platforms
 
-\<p> \<img src="[https://img.shields.io/badge/Arduino_IDE-00979D?style=for-the-badge&logo=arduino&logoColor=white](https://img.shields.io/badge/Arduino_IDE-00979D?style=for-the-badge\&logo=arduino\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/STM32CubeIDE-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white](https://img.shields.io/badge/STM32CubeIDE-03234B?style=for-the-badge\&logo=stmicroelectronics\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Keil_uVision-394049?style=for-the-badge](https://img.shields.io/badge/Keil_uVision-394049?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Proteus-20232A?style=for-the-badge](https://img.shields.io/badge/Proteus-20232A?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/Wokwi-20232A?style=for-the-badge](https://img.shields.io/badge/Wokwi-20232A?style=for-the-badge)"/> \<img src="[https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge\&logo=mathworks\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white](https://img.shields.io/badge/Git-F05032?style=for-the-badge\&logo=git\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</p>
+<p> <img src="https://img.shields.io/badge/Arduino_IDE-00979D?style=for-the-badge&logo=arduino&logoColor=white"/> <img src="https://img.shields.io/badge/STM32CubeIDE-03234B?style=for-the-badge&logo=stmicroelectronics&logoColor=white"/> <img src="https://img.shields.io/badge/Keil_uVision-394049?style=for-the-badge"/> <img src="https://img.shields.io/badge/Proteus-20232A?style=for-the-badge"/> <img src="https://img.shields.io/badge/Wokwi-20232A?style=for-the-badge"/> <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=mathworks&logoColor=white"/> <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/> </p>
 
 ### 🌐 IoT & Application Development
 
-\<p> \<img src="[https://img.shields.io/badge/ESP32_IoT-E7352C?style=for-the-badge&logo=espressif&logoColor=white](https://img.shields.io/badge/ESP32_IoT-E7352C?style=for-the-badge\&logo=espressif\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge\&logo=firebase\&logoColor=black)"/> \<img src="[https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge\&logo=flutter\&logoColor=white)"/> \<img src="[https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge\&logo=dart\&logoColor=white)"/> \</p>
+<p> <img src="https://img.shields.io/badge/ESP32_IoT-E7352C?style=for-the-badge&logo=espressif&logoColor=white"/> <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black"/> <img src="https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white"/> <img src="https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white"/> </p>
 
 ---
 
@@ -129,15 +129,15 @@ Planning to explore ADC sampling, timer-based signal acquisition, waveform displ
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-readme-stats.vercel.app/api?username=Arun-indhu&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=Arun-indhu\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />
+<img src="https://github-readme-stats.vercel.app/api?username=Arun-indhu&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
 
-\<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Arun-indhu&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Arun-indhu\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arun-indhu&layout=compact&theme=tokyonight&hide_border=true" height="165" />
 
-\<img src="[https://streak-stats.demolab.com?user=Arun-indhu&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=Arun-indhu\&theme=tokyonight\&hide_border=true)" />
+<img src="https://streak-stats.demolab.com?user=Arun-indhu&theme=tokyonight&hide_border=true" />
 
-\</div>
+</div>
 
 ---
 
@@ -156,26 +156,26 @@ Planning to explore ADC sampling, timer-based signal acquisition, waveform displ
 
 ## 🤝 Let's Connect
 
-\<div align="center">
+<div align="center">
 
-\<a href="[https://github.com/Arun-indhu](https://github.com/Arun-indhu)">
-\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
-\</a>
+<a href="https://github.com/Arun-indhu">
+<img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
-\<a href="[https://www.linkedin.com/in/arun-mariappan-b88440327](https://www.linkedin.com/in/arun-mariappan-b88440327)"> \<img src="[https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a>
+<a href="https://www.linkedin.com/in/arun-mariappan-b88440327"> <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"/> </a>
 
-\<a href="mailto\:arunmariappan1602\@gmail.com"> \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)"/> \</a>
+<a href="mailto:arunmariappan1602@gmail.com"> <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/> </a>
 
-\</div>
+</div>
 
 ---
 
-\<div align="center">
+<div align="center">
 
 ### 💡 "Learning Today, Building Tomorrow!"
 
 ⭐ Thanks for visiting my GitHub profile!
 
-\<img src="[https://komarev.com/ghpvc/?username=Arun-indhu&label=Profile%20Views&color=blue&style=flat](https://komarev.com/ghpvc/?username=Arun-indhu\&label=Profile%20Views\&color=blue\&style=flat)" />
+<img src="https://komarev.com/ghpvc/?username=Arun-indhu&label=Profile%20Views&color=blue&style=flat" />
 
-\</div>
+</div>
