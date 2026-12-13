@@ -110,23 +110,8 @@
 
 🔗 [**View Project Repository**](https://github.com/Arun-indhu/ESP32-Traffic-Light-Controller)
 
-### 3. 🔄 Digital Multiplexing System Using MATLAB and Simulink
 
-**MATLAB | Simulink | Digital Communication**
-
-- Designed a four-channel digital multiplexing system.
-- Simulated multiplexing and demultiplexing operations.
-- Observed input and output signals using simulation scopes.
-
-### 4. 📊 Real-Time Signal Analysis and Filtering Using MATLAB
-
-**MATLAB | Simulink | Signal Processing**
-
-- Developed a MATLAB-based signal analysis and filtering simulation.
-- Applied signal processing techniques to study noise reduction.
-- Worked on signal characteristics and analysis.
-
-### 5. 💧 IoT-Based Smart Water Flow Control System
+### 3. 💧 IoT-Based Smart Water Flow Control System
 
 **IoT | Smart Monitoring | Product Analysis**
 
@@ -134,6 +119,25 @@
 - Researched sensors and technologies for water monitoring.
 - Identified product features for leakage detection and automated control.
 - Role: Product Analysis.
+
+
+### 4. 🔄 Digital Multiplexing System Using MATLAB and Simulink
+
+**MATLAB | Simulink | Digital Communication**
+
+- Designed a four-channel digital multiplexing system.
+- Simulated multiplexing and demultiplexing operations.
+- Observed input and output signals using simulation scopes.
+
+
+### 5. 📊 Real-Time Signal Analysis and Filtering Using MATLAB
+
+**MATLAB | Simulink | Signal Processing**
+
+- Developed a MATLAB-based signal analysis and filtering simulation.
+- Applied signal processing techniques to study noise reduction.
+- Worked on signal characteristics and analysis.
+
 
 ### 6. ⚡ Footstep Energy Generator
 
