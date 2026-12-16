@@ -29,8 +29,8 @@
 
 - 🎓 B.Tech Electronics and Communication Engineering student.
 - 🔌 Specialization in Embedded Engineering.
-- 📚 Currently in 5th Semester | Expected Graduation: 2028.
-- 📊 CGPA: 8.57/10.
+- 📚 Currently in 6th Semester | Expected Graduation: 2028.
+- 📊 CGPA: 8.61/10.
 - 💻 Learning Embedded C and microcontroller programming.
 - ⚡ Exploring ESP32, STM32, Arduino and IoT technologies.
 - 🔧 Interested in firmware development and hardware-software integration.
